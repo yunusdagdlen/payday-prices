@@ -1,34 +1,34 @@
 {
   "currencies": {
     "USD": {
-      "buying": 51.4146,
-      "selling": 51.5072,
-      "date": "2026-12-24"
+      "buying": 51.4565,
+      "selling": 51.5492,
+      "date": "2026-12-25"
     },
     "EUR": {
-      "buying": 54.9335,
-      "selling": 55.0325,
-      "date": "2026-12-24"
+      "buying": 55.073,
+      "selling": 55.1722,
+      "date": "2026-12-25"
     },
     "GBP": {
-      "buying": 65.5494,
-      "selling": 65.8912,
-      "date": "2026-12-24"
+      "buying": 65.7278,
+      "selling": 66.0705,
+      "date": "2026-12-25"
     },
     "CHF": {
-      "buying": 59.3066,
-      "selling": 59.6874,
-      "date": "2026-12-24"
+      "buying": 59.4993,
+      "selling": 59.8814,
+      "date": "2026-12-25"
     }
   },
   "gold": {
     "gram": {
-      "price": 6090.0,
-      "date": "2026-12-24",
+      "price": 6050.0,
+      "date": "2026-12-25",
       "series": "TP.ALTINPIYASA.KAP02",
       "unit": "TRY/gram"
     }
   },
-  "updatedAt": "2026-12-24T19:19:35+00:00",
+  "updatedAt": "2026-12-25T19:08:07+00:00",
   "source": "TCMB günlük kurlar (döviz alış/satış) · TCMB EVDS BİST altın kapanış"
 }
